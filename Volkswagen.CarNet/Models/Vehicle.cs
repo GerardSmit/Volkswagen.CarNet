@@ -10,11 +10,11 @@ public class Vehicle(
 {
     public VehicleModel Raw { get; } = raw;
 
-    public string Vin => raw.Vin;
+    public string Vin => Raw.Vin;
 
-    public string Model => raw.Model;
+    public string Model => Raw.Model;
 
-    public string Nickname => raw.Nickname;
+    public string Nickname => Raw.Nickname;
 
     public VolkswagenClient Client => client;
 

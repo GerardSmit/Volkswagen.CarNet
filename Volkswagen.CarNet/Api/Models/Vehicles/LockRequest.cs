@@ -5,11 +5,11 @@ namespace Volkswagen.CarNet.Api.Models.Vehicles;
 public class LockRequest
 {
     [JsonPropertyName("spin")]
-    public string Pin { get; set; }
+    public required string Pin { get; set; }
 }
 
 public class UnlockRequest
 {
     [JsonPropertyName("spin")]
-    public string Pin { get; set; }
+    public required string Pin { get; set; }
 }

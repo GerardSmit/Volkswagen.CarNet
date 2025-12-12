@@ -17,8 +17,6 @@ foreach (var email in factory.Emails)
     {
         var client = factory.GetClient(email);
 
-        await client.LoginWithPasswordAsync("YourPasswordHere");
-
         Console.WriteLine((await client.EnsureValidTokenAsync()).AccessToken);
 
         var vehicles = await client.GetVehiclesAsync();
